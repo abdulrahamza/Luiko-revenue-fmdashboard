@@ -1,0 +1,5 @@
+{
+  "name": "Lauki Revenue Dashboard",
+  "description": "A real-time dashboard for tracking USDC revenue on the Base chain using Moralis API.",
+  "requestFramePermissions": []
+}
